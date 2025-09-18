@@ -1,0 +1,783 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    flex-wrap: wrap;
+}
+
+        /* animation  */
+
+.anima{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    gap: 50px;
+    height: 35px;
+}
+
+.sale-anime{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    display: flex;
+    position: relative;
+    animation-name: alternative;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-direction:unset;
+}
+
+@keyframes alternative {
+    from{
+        left: 160vh;
+    }to{
+        left:10vh;
+    }
+}
+
+      /* nav bar */
+
+header nav{
+    background-color: lightgray;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.container{
+    background: #000;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.select{
+    border: none;
+    height: 35px;
+    width: 100px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    flex-wrap: wrap;
+    transition-property: width;
+    transition-duration: 0.5s;
+    transition-delay: 0s;
+    cursor: pointer;
+}
+
+.select:hover{
+    background-color: #D3D3D3;
+    color: #000;
+    width: 150px;
+}
+
+.select1{
+    border: none;
+    height: 35px;
+    width: 150px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: #D3D3D3;
+    color: rgb(0, 0, 0);
+}
+
+     /* icons */
+
+.icon{
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+.fa-solid{
+    margin-left: 570px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+.fa-phone{
+    margin-left: 630px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+     /* sale pic */
+
+.template6{
+    margin-left: 66px;
+    padding-top: 15px;
+    flex-wrap: wrap;
+}
+
+.templ{
+    flex-wrap: wrap;
+    border-radius: 10px;
+    margin-left: 60px;
+}
+
+
+
+  /* heading */
+
+.heading{
+    margin-top: 10px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+    font-size: 25px;
+    border-radius: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+
+           /* all item */
+
+.allitem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ /* iteam 1 */
+
+.iteam1{
+    position: relative;
+    width: 475px;
+    height: 675px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    margin-left: 25px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: #ececec;
+}
+
+.iteam1:hover{
+    box-shadow: 0 6px 15px rgb(0, 0, 0);
+}
+
+.shoesimg1{
+    display: block;
+    height: 425px;
+    width: 470px;
+    margin-top: 2px;
+    margin-left: 2px;
+    border-radius: 10px;
+}
+
+.infor1{
+    margin-left: 20px;
+}
+.head1{
+    font-size: 35px;
+    font-weight: 800;
+    margin-top: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.8s ease;
+}
+
+.overimg{
+    height: 425px;
+    width: 470px;
+    margin-top: 2px;
+    margin-left: 2px;
+    border-radius: 10px;
+}
+
+.iteam1:hover .overlay {
+  opacity: 1;
+}
+
+.priceor1{
+    font-size: 28px;
+    font-weight: 300;
+    margin-top: 8px;
+}
+
+.pricedis1{
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+   /* iteam 2 */
+
+.iteam2{
+    position: relative;
+    width: 475px;
+    height: 675px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 27px;
+    cursor: pointer;
+    background-color: #ececec;
+}
+
+.iteam2:hover{
+    box-shadow: 0 6px 15px rgb(0, 0, 0);
+}
+
+.shoesimg2{
+    display: block;
+    height: 425px;
+    width: 470px;
+    margin-left: 2px;
+    margin-top: 2px;
+    border-radius: 10px;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.5s ease;
+}
+
+.overimg{
+    height: 425px;
+    width: 470px;
+    margin-top: 2px;
+    margin-left: 2px;
+    border-radius: 10px;
+}
+
+.iteam1:hover .overlay {
+  opacity: 1;
+}
+
+.infor2{
+    margin-left: 20px;
+}
+.head2{
+    font-size: 35px;
+    font-weight: 800;
+    margin-top: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.priceor2{
+    font-size: 28px;
+    font-weight: 300;
+    margin-top: 8px;
+}
+
+.pricedis2{
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+     
+       /* allitam sec*/
+
+.allitem1{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+       /* save 51% */
+
+.save{
+    font-size: 29px;
+    color: red;
+    margin-top: 10px;
+}
+
+            /* perfume section */
+
+.perfume{
+    margin-left: 50px;
+    flex-wrap: wrap;
+}
+
+.fran_head{
+    position: relative;
+    bottom: 290px;
+    left: 815px;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.perfumeimg{
+    margin-top: 23px;
+    width: 1980px;
+    height: 735px;
+    margin-left: 10px;
+    border-radius: 5px;
+    opacity: 0.8;
+}
+
+.perbut{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+
+.per{
+   height: 80px;
+   width: 220px;
+   position: absolute;
+   left: 760px;
+   bottom: 140px;
+   border: 3px solid black;
+   font-size: 40px;
+   font-family: Geneva, Tahoma, sans-serif;
+   background-color: transparent;
+   cursor: pointer;
+   transform: right;
+   transition: 0.5s;
+}
+
+.per:hover{
+    background-color: #D3D3D3;
+}
+
+.per2{
+     height: 80px;
+     width: 220px;
+     position: absolute;
+     right: 740px;
+     bottom: 140px;
+     border: 3px solid black; 
+     font-size: 40px;
+     font-family: Geneva, Tahoma, sans-serif;
+     background-color: transparent;
+     cursor: pointer;
+     transition: 0.4s;
+}  
+
+.per2:hover{
+    background-color: #D3D3D3;
+}
+
+      /* perfume item */
+
+.perfume_item{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+      /* perfume section 1 */
+
+.per_image{
+    border: 4px solid black;
+    border-radius: 50%;
+}
+
+.per_pic1{
+    clip-path: circle(50%);
+    filter: contrast(120%);
+    transition : 0.8s;
+    position: relative;
+}
+
+.per_pic1:hover {
+    transform: scale(1.1);
+}
+
+.heading{
+    color: #000;
+}
+
+    /* perfume iteam */
+
+.scent-per{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 35px;
+}
+
+.al-per-it{
+    height: 740px;
+    width: 90%;
+    margin: 3em auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    display: flex;
+    scroll-behavior: smooth;
+    anchor-name: --al-per-it;
+    scroll-snap-type: x mandatory;
+}
+
+.al-per-it::-webkit-scrollbar{
+    display: none;
+}
+
+.al-per-it::scroll-button(right), .al-per-it::scroll-button(left) {
+    content: '\2192';
+    border: none;
+    background-color: rgb(0, 0, 0);
+    font-family: consolas;
+    font-size: 3rem;
+    color: #D3D3D3;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --al-per-it;
+    position-area: right center;
+    translate: -50%;
+    transition: 2s;
+}
+
+.al-per-it::scroll-button(left) {
+    content: '\2190';
+    position-area: left center;
+    translate: 50%;
+}
+
+.al-per-it::scroll-button(right):disabled, .al-per-it::scroll-button(left):disabled {
+    opacity: 0.5;
+    cursor: auto;
+}
+
+.iteam{
+    scroll-snap-align: start;
+    flex: 0 0 20em;
+    width: 405px;
+    height: 635px;
+    aspect-ratio: 5 / 3;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    margin-top: 15px;
+    margin-left: 32px;
+    background-color: #ececec;
+    cursor: pointer;
+}
+
+.iteam:hover{
+    box-shadow: 0 6px 13px rgb(0, 0, 0);
+}
+
+.perimg{
+    height: 390px;
+    width: 390px;
+    margin-left: 7px;
+    margin-top: 7px;
+    border-radius: 10px;
+}
+
+.iteamprice{
+    margin-top: 8px;
+    margin-left: 30px;
+}
+.iteamhead{
+    font-size: 35px;
+    font-weight: 800;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.price{
+    font-size: 26px;
+    font-weight: 300;
+    margin-top: 8px;
+}
+
+.sa_ve{
+    font-size: 28px;
+    color: red;
+    margin-top: 10px;
+}
+
+.pay{
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+         /* custumer feedback */
+
+.cf1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 35px;
+}
+
+.al-card_customer{
+    height: 870px;
+    width: 90%;
+    margin: 3em auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    display: flex;
+    scroll-behavior: smooth;
+    anchor-name: --al_card_customer;
+    scroll-snap-type: x mandatory;
+}
+
+.al-card_customer::-webkit-scrollbar{
+    display: none;
+}
+
+.al-card_customer::scroll-button(right), .al-card_customer::scroll-button(left) {
+    content: '\2192';
+    border: none;
+    background-color: black;
+    font-family: consolas;
+    font-size: 3em;
+    color: #D3D3D3;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --al_card_customer;
+    position-area: right center;
+    translate: -50%;
+    transition: 5s;
+}
+
+.al-card_customer::scroll-button(left) {
+    content: '\2190';
+    position-area: left center;
+    translate: 50%;
+    transition: 1.5s;
+}
+
+.al-card_customer::scroll-button(right):disabled, .al-card_customer::scroll-button(left):disabled {
+    opacity: 0.5;
+    cursor: auto;
+}
+
+.custmer{
+    scroll-snap-align: start;
+    flex: 0 0 20em;
+    width: 425px;
+    height: 830px;
+    aspect-ratio: 5 / 3;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    margin-top: 32px;
+    margin-left: 30px;
+    background-color: #ececec;
+    cursor: pointer;
+}
+
+.custmer_img{
+    height: 370px;
+    width: 425px;
+}
+
+.sthed{
+    display: flex;
+    padding-top: 25px;
+}
+
+.fas{
+    font-size: 23px;
+    color: goldenrod;
+    margin-left: 11px;
+}
+
+#star_head{
+    font-size: 30px;
+    margin-left: 75px;
+}
+
+.cus_fed_hesd{
+    margin-top: 20px;
+    font-size: 35px;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    margin-left: 11px;
+}
+
+.fed_para{
+    margin-top: 20px;
+    font-size: 25px;
+    margin-left: 11px;
+}
+
+.feed_name{
+    font-size: 40px;
+    font-weight: 800;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+
+        /* footer */
+
+.foot{
+    display: flex;
+}
+
+footer{
+    background-color: #D3D3D3;
+    height: 700px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.git_main{
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+.git{
+    font-size: 45px;
+    margin-left: 43px;
+    padding-top: 50px;
+}
+
+.call{
+    display: flex;
+    padding-top: 20px;
+}
+
+#ph{
+    font-size: 28px;
+    color: #000;
+    margin-left: 43px;
+    margin-top: 5px;
+}
+
+.num{
+    margin-left: 86px;
+    font-size: 29px;
+    color: #272727;
+}
+
+.icons{
+    display: flex;
+    font-size: 45px;
+    margin-top: 75px;
+    margin-left: 55px;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.fa-brands{
+    transition: 0.6s;
+}
+
+.fa-brands:hover{
+    margin-top: -20px;
+}
+
+      /* catogri */
+
+.catogri{
+    padding-top: 50px;
+    color: #000;
+    margin-left: 120px;
+}
+
+.catnam{
+    display: contents;
+    justify-content: center;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 29px;
+}
+
+.headcato{
+    font-size: 42px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.nmecate{
+    color: #000;
+    font-size: 22px;
+    font-family:sans-serif;
+    border-bottom: none;
+    gap: 15px;
+    line-height: 46px;
+}
+
+a.nmecate {text-decoration: none; }
+
+.nmecate:hover{
+    color: #333333;
+}
+
+         /* services */
+
+.service{
+    padding-top: 50px;
+    color: #000;
+    margin-left: 120px;
+}
+
+.sernm{
+    display: contents;
+    justify-content: center;
+    text-align: center;
+    font-size: 24px;
+    margin-top: 29px;
+}
+
+.headser{
+    font-size: 42px;
+    color: #000000;
+    font-family: sans-serif;
+    margin-left: 10px;
+}
+
+.nameser{
+    color: #000;
+    font-size: 22px;
+    font-family:sans-serif;
+    border-bottom: none;
+    gap: 15px;
+    line-height: 50px;
+}
+
+a.nameser {text-decoration: none; }
+
+.nameser:hover {
+    color: #2b2b2b;
+}

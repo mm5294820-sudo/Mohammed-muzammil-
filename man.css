@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    flex-wrap: wrap;
+}
+
+      /* nav bar */
+
+header nav{
+    background-color: lightgray;
+    flex-wrap: wrap;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.container{
+    background: #000;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.select{
+    border: none;
+    height: 35px;
+    width: 100px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    flex-wrap: wrap;
+    transition-property: width;
+    transition-duration: 0.5s;
+    transition-delay: 0s;
+    cursor: pointer;
+}
+
+.select:hover{
+    background-color: #D3D3D3;
+    color: #000;
+    width: 150px;
+}
+
+.select2{
+    border: none;
+    height: 35px;
+    width: 150px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: #D3D3D3;
+    color: rgb(0, 0, 0);
+}
+        /* icons */
+
+.icon{
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+.fa-solid{
+    margin-left: 570px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+.fa-phone{
+    margin-left: 630px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+      /* COLLACTION_HEADING */
+
+.COLLACTION_HEADING{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    font-size: 25px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+        /* collection iteam */
+
+.collect_items{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.coll_img{
+    border: 4px solid black;
+    border-radius: 50%;
+    transition : 0.8s;
+}
+
+/* .coll_img:hover{
+    transform: scale(1.1);
+} */
+
+.pics{
+    clip-path: circle(50%);
+    filter: contrast(120%);
+    transition : 0.8s;
+    position: relative;
+}
+
+.pics:hover{
+    transform: scale(1.1);
+}
+
+.heading{
+    color: #000; 
+    margin-left: 60px;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.heading1{
+    color: #000;
+    margin-top: 15px;
+    margin-left: 85px;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+      /* all men headind */
+
+.all_head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 45px;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+      /* all iteam section */
+
+.allitem{
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+}
+
+ /* iteam 1 */
+
+.iteam1{
+    width: 475px;
+    height: 675px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: #ececec;
+    position: relative;
+}
+
+.iteam1:hover{
+    box-shadow: 0 6px 15px rgb(0, 0, 0);
+}
+
+.shoesimg1{
+    display: block;
+    height: 425px;
+    width: 470px;
+    margin-top: 2px;
+    margin-left: 2px;
+    border-radius: 10px;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.8s ease;
+}
+
+.overimg{
+    height: 425px;
+    width: 470px;
+    margin-top: 2px;
+    margin-left: 2px;
+    border-radius: 10px;
+}
+
+.iteam1:hover .overlay {
+  opacity: 1;
+}
+
+.infor1{
+    margin-left: 20px;
+}
+.head1{
+    font-size: 35px;
+    font-weight: 800;
+    margin-top: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.priceor1{
+    font-size: 28px;
+    font-weight: 300;
+    margin-top: 8px;
+}
+
+.pricedis1{
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+.save{
+    font-size: 29px;
+    color: red;
+    margin-top: 10px;
+}
