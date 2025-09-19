@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    flex-wrap: wrap;
+}
+
+      /* nav bar */
+
+header nav{
+    background-color: lightgray;
+    flex-wrap: wrap;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.container{
+    background: #000;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.select{
+    border: none;
+    height: 35px;
+    width: 100px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    flex-wrap: wrap;
+    transition-property: width;
+    transition-duration: 0.5s;
+    transition-delay: 0s;
+    cursor: pointer;
+}
+
+.select:hover{
+    background-color: #D3D3D3;
+    color: #000;
+    width: 150px;
+}
+
+.select3{
+    border: none;
+    height: 35px;
+    width: 150px;
+    border-radius: 65px;
+    font-size: 20px;
+    background-color: #D3D3D3;
+    color: rgb(0, 0, 0);
+}
+        /* icons */
+
+.icon{
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+.fa-solid{
+    margin-left: 570px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+.fa-phone{
+    margin-left: 630px;
+    position: absolute;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+      /* COLLACTION_HEADING */
+
+.COLLACTION_HEADING{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    font-size: 25px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+        /* collection iteam */
+
+.collect_items{
+    display: flex;
+    gap: 45px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.coll_img{
+    border: 4px solid black;
+    border-radius: 50%;
+    transition : 0.8s;
+}
+
+.pics{
+    clip-path: circle(50%);
+    filter: contrast(120%);
+    transition : 0.8s;
+    position: relative;
+}
+
+.pics:hover{
+    transform: scale(1.2);
+}
+
+.heading{
+    color: #000; 
+    margin-left: 60px;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.heading1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #000;
+    margin-top: 19px;
+    font-weight: 700;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
